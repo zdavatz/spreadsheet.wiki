@@ -18,5 +18,5 @@ row.default_format = Spreadsheet::Format.new font: Spreadsheet::Font.new("Courie
 
 ## To Combine Multiple Formats 
 ```ruby
-row.default_format = Spreadsheet::Format.new color: :red, font: Spreadsheet::Font.new("Courier New")
+row.default_format = Spreadsheet::Format.new font: Spreadsheet::Font.new("Courier New", color: :red)
 ```
